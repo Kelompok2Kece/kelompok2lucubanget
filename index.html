@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kelompok 2</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      overflow-x:hidden;
+      scroll-behavior:smooth;
+    }
+
+    section{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:40px;
+      color:white;
+    }
+
+    .content{
+      background: rgba(0,0,0,0.55);
+      padding:30px;
+      border-radius:20px;
+      max-width:950px;
+      animation: muncul 1s ease;
+    }
+
+    h1{
+      font-size:45px;
+      margin-bottom:20px;
+    }
+
+    h2{
+      font-size:35px;
+      margin-bottom:20px;
+    }
+
+    p, li{
+      font-size:24px;
+      line-height:1.8;
+    }
+
+    ul{
+      list-style:none;
+      margin-top:20px;
+    }
+
+    /* Slide 1 - Batak */
+    #slide1{
+      background:
+      linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+    }
+
+    /* Slide 2 - Toraja */
+    #slide2{
+      background:
+      linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+      url('https://upload.wikimedia.org/wikipedia/commons/7/71/Tongkonan_Toraja.jpg');
+      background-size:cover;
+      background-position:center;
+    }
+
+    /* Slide 3 - Bugis */
+    #slide3{
+      background:
+      linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+      url('https://upload.wikimedia.org/wikipedia/commons/5/52/Phinisi_Ship.jpg');
+      background-size:cover;
+      background-position:center;
+    }
+
+    /* Slide 4 - Makassar */
+    #slide4{
+      background:
+      linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+      url('https://upload.wikimedia.org/wikipedia/commons/0/0f/Fort_Rotterdam_Makassar.jpg');
+      background-size:cover;
+      background-position:center;
+    }
+
+    /* Slide 5 - Ambon */
+    #slide5{
+      background:
+      linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+      url('https://upload.wikimedia.org/wikipedia/commons/e/e3/Ambon_Traditional_Dance.jpg');
+      background-size:cover;
+      background-position:center;
+    }
+
+    img{
+      width:350px;
+      margin-top:25px;
+      border-radius:20px;
+      border:4px solid white;
+    }
+
+    @keyframes muncul{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    .btn{
+      position:fixed;
+      right:20px;
+      bottom:20px;
+      background:white;
+      color:black;
+      padding:12px 18px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- SLIDE 1 -->
+  <section id="slide1">
+    <div class="content">
+      <h1>
+        Lampu Penerang Gedung Hasil Pertanian 
+        yang Terintegrasi dengan Panel Surya
+      </h1>
+
+      <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?q=80&w=1000&auto=format&fit=crop" 
+      alt="Panel Surya">
+
+      <p style="margin-top:20px;">
+        Teknologi ramah lingkungan untuk penerangan gedung hasil pertanian.
+      </p>
+    </div>
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section id="slide2">
+    <div class="content">
+      <h2>Selamat Datang di Kelompok Kami <br> Kelompok 2 😎</h2>
+
+      <ul>
+        <li>🔥 1. Kelompok paling kece</li>
+        <li>🚀 2. Kelompok paling gacor</li>
+        <li>🤝 3. Kelompok paling kompak</li>
+        <li>😎 4. Kelompok paling keren</li>
+        <li>🗣️ 5. Kelompok paling yapping</li>
+        <li>💪 6. Kelompok paling semangat</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section id="slide3">
+    <div class="content">
+      <h2>Anggota Kelompok Kami ✨</h2>
+
+      <ul>
+        <li>😎 1. Kevin Situmorang — sipaling ganteng</li>
+        <li>🗣️ 2. Asrul — sipaling yapping</li>
+        <li>🔥 3. Satya — sipaling kece</li>
+        <li>🧔 4. Syawal — sipaling jenggot</li>
+        <li>📚 5. Viki — sipaling sibuk</li>
+        <li>😂 6. Aul — sipaling lucu</li>
+        <li>🌸 7. Rista — sipaling adek</li>
+        <li>✨ 8. Megah — sipaling menawan</li>
+        <li>💖 9. Wawa — sipaling cantik</li>
+        <li>🥰 10. Wisna — sipaling imut</li>
+        <li>🌷 11. Wilda — sipaling pretty</li>
+        <li>🌼 12. Aisha — sipaling kalem</li>
+        <li>☁️ 13. Syira — sipaling soft</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SLIDE 4 -->
+  <section id="slide4">
+    <div class="content">
+      <h1>Ucapan Terima Kasih 💐</h1>
+
+      <p style="font-size: 28px; line-height: 1.8;">
+        Terima kasih kepada Kakak 
+        <b>Putri Indri Pratiwi</b> 
+        yang telah membersamai kami selama proses praktikum 
+        <b>Rangkaian Listrik dan Elektrifikasi</b>.
+        <br><br>
+
+        Terima kasih atas bimbingan, kesabaran, 
+        serta ilmu yang telah diberikan kepada kami. 
+        Semoga kakak selalu diberikan kesehatan, 
+        kebahagiaan, dan dilancarkan seluruh proses perkuliahannya.
+        <br><br>
+
+        Ditunggu gelar <b>CUMLAUDE</b>-nya Kak! 🎓✨
+      </p>
+    </div>
+  </section>
+
+  <!-- SLIDE 5 -->
+  <section id="slide5">
+    <div class="content">
+      <h1>Sekian Terima Kasih 🙏</h1>
+
+      <p>
+        Dari Kelompok Kami
+      </p>
+
+      <br><br>
+
+      <h2>
+        MAULIATE HORAS <br><br>
+        SALAMA KI <br><br>
+        KURRE SUMANGA <br><br>
+        MENA MURIA
+      </h2>
+    </div>
+  </section>
+
+  <a href="#slide1" class="btn">⬆ Kembali</a>
+
+</body>
+</html>
